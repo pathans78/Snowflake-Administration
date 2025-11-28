@@ -1,0 +1,38 @@
+[
+  {
+    "user_id": 1,
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "age": 28,
+    "department": "Engineering",
+    "active": true,
+    "metadata": {
+      "signup_date": "2025-01-15",
+      "preferences": ["dark_mode", "notifications"]
+    }
+  },
+  {
+    "user_id": 2,
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "age": 35,
+    "department": "Marketing",
+    "active": true,
+    "metadata": {
+      "signup_date": "2025-02-20",
+      "preferences": ["email_updates"]
+    }
+  },
+  {
+    "user_id": 3,
+    "name": "Carol Lee",
+    "email": "carol@example.com",
+    "age": 42,
+    "department": "Sales",
+    "active": false,
+    "metadata": {
+      "signup_date": "2025-03-10",
+      "preferences": []
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "user_id": 4,
+    "name": "David Kim",
+    "email": "david@example.com",
+    "age": 31,
+    "department": "Engineering",
+    "active": true,
+    "metadata": {
+      "signup_date": "2025-04-05",
+      "preferences": ["dark_mode", "reports"]
+    }
+  },
+  {
+    "user_id": 5,
+    "name": "Eve Garcia",
+    "email": "eve@example.com",
+    "age": 29,
+    "department": "HR",
+    "active": true,
+    "metadata": {
+      "signup_date": "2025-04-12",
+      "preferences": ["notifications", "calendar_sync"]
+    }
+  }
+]
